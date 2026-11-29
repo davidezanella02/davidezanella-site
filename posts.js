@@ -31,6 +31,48 @@
 // ══════════════════════════════════════════════════════
 
 const POSTS = [
+  { id: "concerto-natale-misinto-2026-bacheca",
+    title: "Concerto di Natale 2026 a Misinto",
+    date: "2026-11-29",
+    cover: "",
+    showInGallery: false,
+    pinned: true,
+    eventDate: "2026-12-12",
+    eventTime: "21:00",
+    eventPlace: "Misinto",
+    tags: ["musica", "banda misinto", "concerto", "natale"],
+    relatedPosts: [
+      { id: 'concerto-natale-misinto-2026', label: "📖 Leggi com'è andata:" },
+    ],
+    excerpt: "Il Concerto di Natale del Gruppo Bandistico Misintese Giacomo Puccini",
+    content: `
+      <p>Vi invitiamo a partecipare al Concerto di Natale del Gruppo Bandistico Misintese Giacomo Puccini.</p>
+      <p>Vi aspettiamo!</p>
+      <p>📅 12 Dicembre 2026 · 21:00<br>📍 Misinto</p>
+    `
+  },
+
+  { id: "concerto-natale-gaggiano-2026-bacheca",
+    title: "Concerto di Natale 2026 a Gaggiano",
+    date: "2026-11-29",
+    cover: "",
+    showInGallery: false,
+    pinned: true,
+    eventDate: "2026-12-13",
+    eventTime: "17:00",
+    eventPlace: "Gaggiano",
+    tags: ["musica", "banda gaggiano", "concerto", "natale"],
+    relatedPosts: [
+      { id: 'concerto-natale-gaggiano-2026', label: "📖 Leggi com'è andata:" },
+    ],
+    excerpt: "Il Concerto di Natale del Corpo Musicale di Gaggiano",
+    content: `
+      <p>Vi invitiamo a partecipare al Concerto di Natale del Corpo Musicale di Gaggiano.</p>
+      <p>Vi aspettiamo!</p>
+      <p>📅 13 Dicembre 2026 · 17:00<br>📍 Gaggiano, Santuario di Sant'Invenzio</p>
+    `
+  },
+
   { id: "feste-santa-cecilia-2026",
     title: "Novembre in banda: le feste di Santa Cecilia",
     date: "2026-11-29",
