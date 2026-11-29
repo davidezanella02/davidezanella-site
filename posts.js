@@ -44,10 +44,10 @@ const POSTS = [
     relatedPosts: [
       { id: 'concerto-natale-misinto-2026', label: "📖 Leggi com'è andata:" },
     ],
-    excerpt: "Il Concerto di Natale del Gruppo Bandistico Misintese Giacomo Puccini",
+    excerpt: "Si apre la stagione dei concerti natalizi: primo appuntamento sabato sera a Misinto con il Gruppo Bandistico Misintese.",
     content: `
-      <p>Vi invitiamo a partecipare al Concerto di Natale del Gruppo Bandistico Misintese Giacomo Puccini.</p>
-      <p>Vi aspettiamo!</p>
+      <p>La maratona dei concerti natalizi si apre ufficialmente a Misinto! Torno sul palco con gli amici del Gruppo Bandistico Misintese "Giacomo Puccini" per una serata di musica e atmosfera delle feste.</p>
+      <p>Se siete in zona, passate a fare un saluto e a scambiarci gli auguri in musica.</p>
       <p>📅 12 Dicembre 2026 · 21:00<br>📍 Misinto</p>
     `
   },
@@ -65,10 +65,10 @@ const POSTS = [
     relatedPosts: [
       { id: 'concerto-natale-gaggiano-2026', label: "📖 Leggi com'è andata:" },
     ],
-    excerpt: "Il Concerto di Natale del Corpo Musicale di Gaggiano",
+    excerpt: "Domenica pomeriggio in musica al Santuario di Sant'Invenzio con il Corpo Musicale di Gaggiano.",
     content: `
-      <p>Vi invitiamo a partecipare al Concerto di Natale del Corpo Musicale di Gaggiano.</p>
-      <p>Vi aspettiamo!</p>
+      <p>Domenica pomeriggio ci spostiamo lungo il Naviglio: sarò con il Corpo Musicale di Gaggiano per il tradizionale Concerto di Natale, nella suggestiva cornice del Santuario di Sant'Invenzio.</p>
+      <p>Un ottimo modo per passare la domenica pomeriggio tra brani natalizi e buona compagnia.</p>
       <p>📅 13 Dicembre 2026 · 17:00<br>📍 Gaggiano, Santuario di Sant'Invenzio</p>
     `
   },
@@ -158,11 +158,10 @@ const POSTS = [
     relatedPosts: [
       { id: 'concerto-natale-palazzolo-2026', label: "📖 Leggi com'è andata:" },
     ],
-    excerpt: "Il Concerto di Natale del Corpo Musicale Santa Cecilia 1900 di Palazzolo Milanese",
+    excerpt: "Appuntamento in casa con il Corpo Musicale Santa Cecilia 1900 al Santuario di via Diaz.",
     content: `
-      <p>Vi invitiamo a partecipare al Concerto di Natale del Corpo Musicale Santa Cecilia 1900 di Palazzolo Milanese.</p>
-      <p>Come negli ultimi anni avverrà presso il santuario di via Diaz.</p>
-      <p>Vi aspettiamo!</p>
+      <p>Si gioca in casa! Venerdì sera vi aspettiamo al Santuario di via Diaz per il Concerto di Natale del Corpo Musicale Santa Cecilia 1900 di Palazzolo Milanese.</p>
+      <p>Un appuntamento ormai fisso delle nostre feste per ritrovarci e farci gli auguri prima di Natale.</p>
       <p>📅 18 Dicembre 2026 · 21:00<br>📍 Palazzolo Milanese, Santuario di via Diaz</p>
     `
   },
@@ -180,11 +179,10 @@ const POSTS = [
     relatedPosts: [
       { id: 'ripresa-scuola-che-sbanda-2026', label: "Ripresa del progetto" },
     ],
-    excerpt: "Il saggio di Natale del progetto musicale nelle scuole di Palazzolo Milanese, con la partecipazione della Junior Band.",
+    excerpt: "I giovani musicisti delle scuole Mazzini e Manzoni salgono sul palco insieme alla Junior Band per il saggio di Natale.",
     content: `
-      <p>Vi invitiamo a partecipare al saggio di Natale del progetto musicale "<a href="scuola-che-sbanda.html"><em>La Scuola che sBanda</em></a>" organizzato dalla <a href="banda-palazzolo.html">Banda di Palazzolo</a>.</p>
-      <p>Come ogni anno avverrà presso il Teatro Papa Giovanni XXIII, Viale Matteotti 57.</p>
-      <p>Vi aspettiamo!</p>
+      <p>Dopo due mesi di prove e prime note, i bambini del progetto "<a href="scuola-che-sbanda.html"><em>La Scuola che sBanda</em></a>" organizzato dalla <a href="banda-palazzolo.html">Banda di Palazzolo</a> sono pronti per il loro primo grande appuntamento dell'anno!</p>
+      <p>Sul palco con loro ci sarà anche la Junior Band per una serata piena di entusiasmo e musica natalizia. Venite a fare il tifo per questi giovani musicisti!</p>
       <p>📅 14 Dicembre 2026 · 21:00<br>📍 Palestra dell'oratorio di Palazzolo Milanese, Viale Bagatti 2</p>
     `
   },
@@ -233,12 +231,11 @@ const POSTS = [
     relatedPosts: [
       { id: 'concerto-natale-cusano-2026', label: "📖 Leggi com'è andata:" },
     ],
-    excerpt: "Il Concerto di Natale del Corpo Musicale Santa Cecilia di Cusano Milanino",
+    excerpt: "Gran finale dei concerti natalizi al Teatro Papa Giovanni XXIII con il Corpo Musicale Santa Cecilia di Cusano Milanino.",
     content: `
-      <p>Vi invitiamo a partecipare al Concerto di Natale del Corpo Musicale Santa Cecilia di Cusano Milanino.</p>
-      <p>Come ogni anno avverrà presso il Teatro Papa Giovanni XXIII, Viale Matteotti 57.</p>
-      <p>Vi aspettiamo!</p>
-      <p>📅 19 Dicembre 2026 · 21:00<br>📍 Cusano Milanino, Teatro Papa Giovanni XXIII</p>
+      <p>Ultimo appuntamento di questo dicembre bandistico: sabato sera saliamo sul palco del Teatro Papa Giovanni XXIII con il Corpo Musicale Santa Cecilia di Cusano Milanino.</p>
+      <p>Una serata a teatro per chiudere in bellezza la stagione dei concerti natalizi prima delle feste...senza contare la piva!</p>
+      <p>📅 19 Dicembre 2026 · 21:00<br>📍 Cusano Milanino, Teatro Papa Giovanni XXIII, Viale Matteotti 57</p>
     `
   },
 
