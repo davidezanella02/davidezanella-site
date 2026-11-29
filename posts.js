@@ -31,6 +31,81 @@
 // ══════════════════════════════════════════════════════
 
 const POSTS = [
+  { id: "saggio-natale-scuola-che-sbanda-2026-bacheca",
+    title: "Saggio di Natale 2026 della Scuola che sBanda",
+    date: "2026-11-29",
+    cover: "",
+    showInGallery: false,
+    pinned: true,
+    eventDate: "2026-12-14",
+    eventTime: "21:00",
+    eventPlace: "Palazzolo Milanese",
+    tags: ["musica", "scuola che sbanda", "natale"],
+    relatedPosts: [
+      { id: 'ripresa-scuola-che-sbanda-2026', label: "Ripresa del progetto" },
+    ],
+    excerpt: "Il saggio di Natale del progetto musicale nelle scuole di Palazzolo Milanese, con la partecipazione della Junior Band.",
+    content: `
+      <p>Vi invitiamo a partecipare al saggio di Natale del progetto musicale "<a href="scuola-che-sbanda.html"><em>La Scuola che sBanda</em></a>" organizzato dalla <a href="banda-palazzolo.html">Banda di Palazzolo</a>.</p>
+      <p>Come ogni anno avverrà presso il Teatro Papa Giovanni XXIII, Viale Matteotti 57.</p>
+      <p>Vi aspettiamo!</p>
+      <p>📅 14 Dicembre 2026 · 21:00<br>📍 Palestra dell'oratorio di Palazzolo Milanese, Viale Bagatti 2</p>
+    `
+  },
+  
+  { id: "ripresa-scuola-che-sbanda-2026",
+    title: "Riparte La Scuola che sBanda",
+    date: "2026-11-29",
+    tags: ["musica", "banda palazzolo", "scuola che sbanda"],
+    excerpt: "È ripartito il progetto musicale nelle scuole di Palazzolo: tra prove degli strumenti, nuovi allievi di trombone ed euphonium e i preparativi per il saggio di Natale con la Junior Band.",
+    cover: "img/posts/2026/ripresa-scuola-che-sbanda-2026.jpg",
+    photoDate: '2026-11-29',
+    showInGallery: false,
+    relatedPosts: [
+      { id: 'saggio-scuola-che-sbanda-2026', label: "Il Saggio a tema Shrek!" },
+    ],
+    content: `
+    <h2>Come funziona il progetto nelle scuole</h2>
+    <p>Anche quest'anno è ripartito <a href="scuola-che-sbanda.html"><em>La Scuola che sBanda</em></a>, il progetto organizzato dalla <a href="banda-palazzolo.html">Banda di Palazzolo</a> in due scuole elementari della zona, in cui insegno trombone ed euphonium. Io seguo il gruppo della scuola Mazzini il giovedì, mentre Elisa insegna alla Manzoni il venerdì.</p>
+    <p>Le lezioni si svolgono nel doposcuola: dopo le 16:30 i bambini iscritti hanno un quarto d'ora per fare merenda e poi si comincia fino alle 18:15. Li dividiamo in due fasce da quarantacinque minuti ciascuna: gli <strong>Esploratori</strong>, cioè chi inizia al primo anno (solitamente in terza elementare), e gli <strong>Eroi</strong>, i ragazzi più grandi di quarta e quinta che proseguono il percorso. Oltre alle lezioni di strumento — che comprendono flauti, clarinetti, sax contralti, corni, trombe, tromboni, euphonium, bassotuba e percussioni — gli Esploratori seguono anche un primo avvicinamento teorico al solfeggio e alla lettura dello spartito insieme a Lara, la coordinatrice del progetto. A proposito di strumenti particolari, quest'anno alla Manzoni abbiamo per la prima volta un bambino che ha scelto il bassotuba: essendo uno strumento enorme per la sua età, sta imparando a suonarlo tenendolo appoggiato su una sedia davanti a sé.</p>
+
+    <h2>La presentazione e la scelta degli strumenti</h2>
+    <p>Siamo ormai partiti da circa due mesi. Tutto inizia a ottobre con una giornata di presentazione durante l'orario scolastico, in cui noi insegnanti suoniamo davanti alle classi per far ascoltare dal vivo i vari timbri. I bambini hanno poi qualche giorno per iscriversi: il corso è completamente gratuito grazie al finanziamento di Fondazione Nord Milano, e alle famiglie resta solo il costo del libro di testo (20 euro) ed eventualmente delle ance, che costano due o tre euro.</p>
+    <p>Nelle due settimane successive gli iscritti provano tutti gli strumenti a rotazione, divisi in piccoli gruppi, per venti minuti ciascuno. Noi insegnanti annotiamo se qualcuno mostra una particolare predisposizione naturale, anche se in così poco tempo è difficile capirlo davvero — e del resto, come nello sport o nello studio, qualsiasi strumento si impara soprattutto con la costanza. Al termine delle prove ogni bambino indica tre preferenze e noi cerchiamo di equilibrare le classi per renderle gestibili. Come sempre i più gettonati sono percussioni, sax, clarinetti e trombe, mentre gli ottoni gravi e il corno attirano meno richieste. Quest'anno nella mia classe del giovedì ho quattro nuovi Esploratori — tre bambine al trombone e un bambino all'euphonium — più tre Eroi già avviati: un trombone e due euphonium (uno dei quali è al primo anno di progetto ma aveva già iniziato nella scuola di musica della banda, quindi l'abbiamo inserito subito tra i più grandi). Un altro mio allievo dell'anno scorso, non potendo più venire il giovedì, si è invece spostato da Elisa il venerdì.</p>
+
+    <h2>Verso il saggio di Natale e quello di fine anno</h2>
+    <p>Con la fine di novembre ci avviciniamo al primo appuntamento importante: il saggio prima delle vacanze di Natale, a cui parteciperanno tutti i bambini insieme alla Junior Band di Palazzolo diretta da Marcello Corti. Dopo soli due mesi gli Esploratori non sono ancora pronti per un brano vero e proprio al loro strumento, quindi si esibiranno con le percussioni e una coreografia preparata da Lara. Gli Eroi suoneranno invece due brani: uno specifico per ciascuna scuola e uno tutti insieme accompagnati dalla Junior Band.</p>
+    <p>Dopo le feste riprenderemo fino al saggio di fine maggio, che ogni anno costruiamo attorno a un tema narrativo: due anni fa avevamo scelto <em>Inside Out</em>, mentre a maggio di quest'anno il filo conduttore è stato <em>Shrek</em>. Se siete curiosi di vederli, trovate i video dei saggi passati — che ho filmato e montato io — <a href="https://www.youtube.com/playlist?list=PL1o1uYsfqEiNMoUeWcZdVanJ-cvprRj1a" target="_blank" rel="noopener noreferrer">in questa playlist</a> insieme a tutti i video della Banda.</p>
+
+    <h2>Perché questo progetto conta</h2>
+    <p>Volevo lasciare questo aggiornamento sul sito per tenere traccia di un impegno che continua a darmi molto: stare a contatto con i bambini mi fa stare bene. Certo, come è normale a quell'età, non tutti studiano a casa dopo una giornata intera di scuola, ma chi si appassiona e si esercita regala grandi soddisfazioni. L'obiettivo, del resto, non è formare piccoli prodigi, ma avvicinarli alla musica e far nascere una passione che li porti poi a proseguire nella scuola della Banda, mantenendo viva sia l'associazione sia una cultura musicale che nelle scuole tradizionali trova ormai poco spazio.</p>
+    <p>Lo vedo ripensando al mio stesso percorso: ho iniziato in prima media senza grande voglia di studiare a casa, ma il semplice fatto di non smettere di andare a lezione e alle prove in banda mi ha fatto migliorare e appassionare col tempo. Anche per me la musica resta un hobby e non una professione, ma il senso di iniziative come questa è proprio offrire ai bambini la possibilità concreta di provare strumenti che altrimenti non avrebbero mai occasione di toccare.</p>
+    <p>A metà dicembre ci aspetta il saggio di Natale: trovate tutti i dettagli aggiornati <a href="INSERISCI_QUI_IL_LINK_BACHECA">nel post in bacheca</a>.</p>
+    `
+  },
+
+  { id: "concerto-natale-cusano-2026-bacheca",
+    title: "Concerto di Natale 2026 a Cusano Milanino",
+    date: "2026-11-29",
+    cover: "img/posts/2026/locandina-concerto-natale-cusano-2026.jpg",
+    showInGallery: false,
+    pinned: true,
+    eventDate: "2026-12-19",
+    eventTime: "21:00",
+    eventPlace: "Cusano Milanino",
+    tags: ["musica", "banda cusano", "concerto", "natale"],
+    relatedPosts: [
+      { id: 'concerto-natale-cusano-2026', label: "📖 Leggi com'è andata:" },
+    ],
+    excerpt: "Il Concerto di Natale del Corpo Musicale Santa Cecilia di Cusano Milanino",
+    content: `
+      <p>Vi invitiamo a partecipare al Concerto di Natale del Corpo Musicale Santa Cecilia di Cusano Milanino.</p>
+      <p>Come ogni anno avverrà presso il Teatro Papa Giovanni XXIII, Viale Matteotti 57.</p>
+      <p>Vi aspettiamo!</p>
+      <p>📅 19 Dicembre 2026 · 21:00<br>📍 Cusano Milanino, Teatro Papa Giovanni XXIII</p>
+    `
+  },
+
   { id: "concerto-palazzolo-vittuone-morricone-2026",
     title: "Morricone al Multisala Le Giraffe",
     date: "2026-09-29",
