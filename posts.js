@@ -36,23 +36,23 @@ const POSTS = [
     date: "2026-11-29",
     tags: ["musica", "banda palazzolo", "banda cusano", "festa"],
     excerpt: "Novembre per un bandista significa una cosa sola: le feste sociali per Santa Cecilia. Tra servizi a Cusano Milanino, la grande festa con la banda di Palazzolo, un invito a cui ho dovuto rinunciare e una riflessione sul valore del suonare.",
-    cover: "img/posts/2026/feste-santa-cecilia-2026-cusano.jpg",
-    photoDate: '2026-11-01',
+    cover: "img/posts/2026/feste-santa-cecilia-2026-elisa.jpg",
+    photoDate: '2026-11-22',
     photos: [
+      {
+        src: 'img/posts/2026/feste-santa-cecilia-2026-cusano.jpg',
+        caption: 'Festa di Santa Cecilia 2026 a Cusano Milanino',
+        date: '2026-11-01',    // opzionale: se omessa usa photoDate ?? date del post
+        // tags: omessi → eredita dal post
+        // postId: omesso → link al post padre
+      },
       {
         src: 'img/posts/2026/feste-santa-cecilia-2026-palazzolo.jpg',
         caption: 'Festa di Santa Cecilia 2026 a Palazzolo Milanese',
         date: '2026-11-22',    // opzionale: se omessa usa photoDate ?? date del post
         // tags: omessi → eredita dal post
         // postId: omesso → link al post padre
-      },
-      /*{
-        src: 'img/posts/2026/campeggio-massa-2026-6.jpg',
-        caption: 'I campeggiatori - Massa 2026',
-        date: '2026-07-31',    // opzionale: se omessa usa photoDate ?? date del post
-        // tags: omessi → eredita dal post
-        // postId: omesso → link al post padre
-      }*/
+      }
     ],
     relatedPosts: [
       { id: 'concerto-santa-cecilia-misinto-2026', label: "Concerto di Santa Cecilia a Misinto 2026" },
@@ -64,8 +64,9 @@ const POSTS = [
     <h2>Primo novembre: Cusano Milanino</h2>
     <p>Il tour di feste è iniziato il primo novembre con la banda di Cusano Milanino, che ormai da qualche anno unisce in un'unica giornata la celebrazione di Santa Cecilia e quella delle Forze Armate. La mattina è stata impegnativa: abbiamo iniziato accompagnando la messa al Santuario della Madonna della Cintura, per poi spostarci subito fuori, davanti al Monumento ai Caduti, per il discorso del sindaco accompagnato dall'<em>Inno di Mameli</em> e dal <em>Silenzio</em> alla tromba.</p>
     <p>Da lì abbiamo sfilato fino al cimitero, dove dopo un secondo intervento del sindaco e il <em>Silenzio Fuori Ordinanza</em>, un musicista ha letto i nomi di tutti i bandisti defunti che hanno fatto parte del gruppo. Usciti dal cimitero, siamo rientrati su viale Matteotti suonando ancora qualche marcetta prima di chiudere il servizio.</p>
+    <img src="img/posts/2026/feste-santa-cecilia-2026-cusano.jpg" alt="Festa di Santa Cecilia 2026 a Cusano Milanino">
     <p>A mezzogiorno è iniziata la festa vera e propria, come da tradizione al ristorante <em>Il Cavaliere</em> di Paderno Dugnano. Il copione è ormai collaudato ma sempre piacevole: pranzo con più portate, vendita dei biglietti della lotteria, una breve suonata per intrattenere gli altri ospiti del locale e infine l'estrazione dei premi. Si torna a casa che è già buio, stanchi ma contenti per la bella giornata in compagnia.</p>
-
+    
     <h2>Ventidue novembre: Palazzolo e la scelta su Gaggiano</h2>
     <p>Dopo la parentesi musicale di Misinto il ventuno novembre, il giorno seguente — domenica ventidue — è toccato alla banda di Palazzolo. La struttura della giornata è stata molto simile a quella di Cusano: messa al Santuario di via Diaz al mattino e poi pranzo sempre al ristorante <em>Il Cavaliere</em>. A cambiare, oltre al menù e ai premi della lotteria, sono stati soprattutto i numeri: avendo Palazzolo più soci e simpatizzanti, l'atmosfera era quella di una festa ancora più grande, animata come sempre da un'esibizione per i clienti del ristorante prima dell'estrazione finale.</p>
     <img src="img/posts/2026/feste-santa-cecilia-2026-palazzolo.jpg" alt="Festa di Santa Cecilia 2026 a Palazzolo Milanese">
