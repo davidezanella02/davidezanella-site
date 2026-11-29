@@ -31,6 +31,99 @@
 // ══════════════════════════════════════════════════════
 
 const POSTS = [
+  { id: "feste-santa-cecilia-2026",
+    title: "Novembre in banda: le feste di Santa Cecilia",
+    date: "2026-11-29",
+    tags: ["musica", "banda palazzolo", "banda cusano", "festa"],
+    excerpt: "Novembre per un bandista significa una cosa sola: le feste sociali per Santa Cecilia. Tra servizi a Cusano Milanino, la grande festa con la banda di Palazzolo, un invito a cui ho dovuto rinunciare e una riflessione sul valore del suonare.",
+    cover: "img/posts/2026/feste-santa-cecilia-2026-cusano.jpg",
+    photoDate: '2026-11-01',
+    photos: [
+      {
+        src: 'img/posts/2026/feste-santa-cecilia-2026-palazzolo.jpg',
+        caption: 'Festa di Santa Cecilia 2026 a Palazzolo Milanese',
+        date: '2026-11-22',    // opzionale: se omessa usa photoDate ?? date del post
+        // tags: omessi → eredita dal post
+        // postId: omesso → link al post padre
+      },
+      /*{
+        src: 'img/posts/2026/campeggio-massa-2026-6.jpg',
+        caption: 'I campeggiatori - Massa 2026',
+        date: '2026-07-31',    // opzionale: se omessa usa photoDate ?? date del post
+        // tags: omessi → eredita dal post
+        // postId: omesso → link al post padre
+      }*/
+    ],
+    relatedPosts: [
+      { id: 'concerto-santa-cecilia-misinto-2026', label: "Concerto di Santa Cecilia a Misinto 2026" },
+    ],
+    content: `
+    <h2>Un mese intenso tra servizi e feste sociali</h2>
+    <p>Come ho già raccontato <a href="post.html?id=concerto-santa-cecilia-misinto-2026">nel post dedicato al concerto di Misinto</a>, novembre è un mese cruciale per il mondo bandistico. Intorno al giorno di Santa Cecilia, patrona della musica, ogni banda organizza la propria festa sociale: suonando in diverse realtà, questo periodo per me diventa sempre particolarmente intenso.</p>
+
+    <h2>Primo novembre: Cusano Milanino</h2>
+    <p>Il tour di feste è iniziato il primo novembre con la banda di Cusano Milanino, che ormai da qualche anno unisce in un'unica giornata la celebrazione di Santa Cecilia e quella delle Forze Armate. La mattina è stata impegnativa: abbiamo iniziato accompagnando la messa al Santuario della Madonna della Cintura, per poi spostarci subito fuori, davanti al Monumento ai Caduti, per il discorso del sindaco accompagnato dall'<em>Inno di Mameli</em> e dal <em>Silenzio</em> alla tromba.</p>
+    <p>Da lì abbiamo sfilato fino al cimitero, dove dopo un secondo intervento del sindaco e il <em>Silenzio Fuori Ordinanza</em>, un musicista ha letto i nomi di tutti i bandisti defunti che hanno fatto parte del gruppo. Usciti dal cimitero, siamo rientrati su viale Matteotti suonando ancora qualche marcetta prima di chiudere il servizio.</p>
+    <p>A mezzogiorno è iniziata la festa vera e propria, come da tradizione al ristorante <em>Il Cavaliere</em> di Paderno Dugnano. Il copione è ormai collaudato ma sempre piacevole: pranzo con più portate, vendita dei biglietti della lotteria, una breve suonata per intrattenere gli altri ospiti del locale e infine l'estrazione dei premi. Si torna a casa che è già buio, stanchi ma contenti per la bella giornata in compagnia.</p>
+
+    <h2>Ventidue novembre: Palazzolo e la scelta su Gaggiano</h2>
+    <p>Dopo la parentesi musicale di Misinto il ventuno novembre, il giorno seguente — domenica ventidue — è toccato alla banda di Palazzolo. La struttura della giornata è stata molto simile a quella di Cusano: messa al Santuario di via Diaz al mattino e poi pranzo sempre al ristorante <em>Il Cavaliere</em>. A cambiare, oltre al menù e ai premi della lotteria, sono stati soprattutto i numeri: avendo Palazzolo più soci e simpatizzanti, l'atmosfera era quella di una festa ancora più grande, animata come sempre da un'esibizione per i clienti del ristorante prima dell'estrazione finale.</p>
+    <img src="img/posts/2026/feste-santa-cecilia-2026-palazzolo.jpg" alt="Festa di Santa Cecilia 2026 a Palazzolo Milanese">
+    <p>Nello stesso giorno ero stato invitato anche al pranzo sociale della banda di Gaggiano, con cui collaboro ormai da qualche anno. Purtroppo non ho ancora imparato a sdoppiarmi e ho dovuto rinunciare: se le date non si fossero sovrapposte ci sarei andato volentieri, ma dovendo scegliere ho dato la precedenza a Palazzolo, sia perché è il paese in cui vivo, sia soprattutto per passare la giornata insieme a Elisa.</p>
+
+    <h2>Una riflessione sul suonare in più bande</h2>
+    <p>Io sono iscritto ufficialmente a due bande, Cusano Milanino e Palazzolo, mentre con altre realtà collaboro come esterno ricevendo un piccolo rimborso per il tempo dedicato e le spese di trasporto. So che nel mondo bandistico, fortemente legato all'idea del volontariato puro, questo aspetto fa ancora storcere il naso a qualcuno. Personalmente, invece, lo trovo un meccanismo sano e utile per tutti: le bande in difficoltà d'organico ricevono un supporto concreto per portare a termine servizi e concerti, e chi suona vede riconosciuto il proprio impegno.</p>
+    <p>Suonare uno strumento non è affatto banale. Oggi il settore musicale è estremamente competitivo e non offre sbocchi professionali a tutti i giovani che vorrebbero farne un mestiere. Per chi, come me, ha scelto un percorso di studi diverso ma continua a coltivare la musica con serietà, ricevere un piccolo riconoscimento materiale significa dare un valore tangibile alle ore di studio e alle competenze acquisite nel tempo.</p>
+    <p>Credo che, soprattutto in un ambito artistico, non debba essere solo un diploma di conservatorio a legittimare un compenso: conta la capacità concreta di offrire un buon servizio, costruita con fatica anche senza un numero di matricola ufficiale. Nella vita adulta serve anche costruire la propria indipendenza economica, e valorizzare una passione in modo onesto e trasparente è una scelta di cui non c'è nulla da giustificare.</p>
+    `
+  },
+
+  { id: "concerto-santa-cecilia-misinto-2026",
+    title: "Concerto di Santa Cecilia con la Banda di Misinto",
+    date: "2026-11-29",
+    tags: ["musica", "concerto"],
+    excerpt: "Il 21 novembre ho suonato con il Gruppo Bandistico Misintese e il Coro Santa Cecilia per la festa della patrona della musica: un bel programma con la Missa Universalis di Flavio Bar e l'occasione di suonare accanto al mio amico Michael.",
+    cover: "img/posts/2026/concerto-santa-cecilia-misinto-2026.jpg",
+    photoDate: '2026-11-21',
+    relatedPosts: [
+      { id: 'raduno-misinto-saronno-2026', label: "Il post precedente sulla banda di Misinto" }
+    ],
+    content: `
+    <h2>La festa della patrona della musica</h2>
+    <p>Il 21 novembre ho suonato con la banda di Misinto in occasione della festa di Santa Cecilia, patrona della musica. È una ricorrenza molto sentita nel mondo bandistico — tant'è che moltissimi complessi della zona portano proprio il suo nome, nella classica formula "Corpo musicale Santa Cecilia". Non è il caso del Gruppo Bandistico Misintese "Giacomo Puccini" APS, che mi ha ospitato quest'anno per questa serata speciale, diretta da Anthony Marotta.</p>
+
+    <h2>Il programma e la collaborazione con il coro</h2>
+    <p>Sul palco con noi c'era anche il Coro Santa Cecilia di Misinto, e l'intero concerto è ruotato attorno all'esecuzione della <em>Missa Universalis</em> di Flavio Bar. Accanto al brano principale abbiamo proposto un repertorio molto suggestivo: il <em>Te Deum</em>, <em>La Vergine degli Angeli</em> tratta da <em>La forza del destino</em> di Giuseppe Verdi, <em>You Raise Me Up</em> e, per chiudere, <em>Dolce sentire</em>.</p>
+    <img src="img/posts/2026/locandina-concerto-santa-cecilia-misinto-2026.jpg" alt="Locandina concerto di Santa Cecilia a Misinto 2026">
+
+    <h2>Suonare fianco a fianco con Michael</h2>
+    <p>Oltre alla bella riuscita della serata — conclusa con un ricco rinfresco di torte e stuzzichini preparati dalle signore del coro — per me è stato un concerto particolarmente piacevole perché ho avuto modo di suonare insieme al mio amico Michael, anche lui trombonista. Michael frequenta il liceo musicale ed è davvero molto bravo: suonandogli accanto si nota subito la differenza tra chi porta avanti la musica come hobby e chi invece sta seguendo un percorso di studi strutturato. Avere accanto musicisti così preparati è sempre uno stimolo e un grande piacere.</p>
+    <p>La collaborazione con la banda di Misinto, tra l'altro, non finisce qui: tornerò a suonare con loro anche per il concerto di Natale del 12 dicembre.</p>
+    `
+  },
+
+  { id: "concerto-natale-palazzolo-2026-bacheca",
+    title: "Concerto di Natale 2026 a Palazzolo Milanese",
+    date: "2026-11-29",
+    cover: "",
+    showInGallery: false,
+    pinned: true,
+    eventDate: "2026-12-18",
+    eventTime: "21:00",
+    eventPlace: "Palazzolo Milanese",
+    tags: ["musica", "banda palazzolo", "concerto", "natale"],
+    relatedPosts: [
+      { id: 'concerto-natale-palazzolo-2026', label: "📖 Leggi com'è andata:" },
+    ],
+    excerpt: "Il Concerto di Natale del Corpo Musicale Santa Cecilia 1900 di Palazzolo Milanese",
+    content: `
+      <p>Vi invitiamo a partecipare al Concerto di Natale del Corpo Musicale Santa Cecilia 1900 di Palazzolo Milanese.</p>
+      <p>Come negli ultimi anni avverrà presso il santuario di via Diaz.</p>
+      <p>Vi aspettiamo!</p>
+      <p>📅 18 Dicembre 2026 · 21:00<br>📍 Palazzolo Milanese, Santuario di via Diaz</p>
+    `
+  },
+
   { id: "saggio-natale-scuola-che-sbanda-2026-bacheca",
     title: "Saggio di Natale 2026 della Scuola che sBanda",
     date: "2026-11-29",
@@ -52,7 +145,7 @@ const POSTS = [
       <p>📅 14 Dicembre 2026 · 21:00<br>📍 Palestra dell'oratorio di Palazzolo Milanese, Viale Bagatti 2</p>
     `
   },
-  
+
   { id: "ripresa-scuola-che-sbanda-2026",
     title: "Riparte La Scuola che sBanda",
     date: "2026-11-29",
@@ -103,6 +196,69 @@ const POSTS = [
       <p>Come ogni anno avverrà presso il Teatro Papa Giovanni XXIII, Viale Matteotti 57.</p>
       <p>Vi aspettiamo!</p>
       <p>📅 19 Dicembre 2026 · 21:00<br>📍 Cusano Milanino, Teatro Papa Giovanni XXIII</p>
+    `
+  },
+
+  { id: "spettacolo-turbopaolo-legnano-2026",
+    title: "A teatro con Elisa per lo spettacolo di Turbopaolo",
+    date: "2026-11-29",
+    tags: ["vita", "compleanno", "spettacolo", "teatro"],
+    excerpt: "Per il mio ventiquattresimo compleanno Elisa mi ha regalato i biglietti per vedere Turbopaolo dal vivo al Teatro Galleria di Legnano: una bella serata di risate insieme.",
+    cover: "img/posts/2026/spettacolo-turbopaolo-legnano-2026.jpg",
+    photoDate: '2026-11-10',
+    photos: [
+      {
+        src: 'img/posts/2026/spettacolo-turbopaolo-legnano-2026-elisa.jpg',
+        caption: 'A Legnano con Elisa per lo spettacolo di Turbopaolo',
+        date: '2026-11-10',    // opzionale: se omessa usa photoDate ?? date del post
+        // tags: omessi → eredita dal post
+        // postId: omesso → link al post padre
+      },
+      /*{
+        src: 'img/posts/2026/campeggio-massa-2026-6.jpg',
+        caption: 'I campeggiatori - Massa 2026',
+        date: '2026-07-31',    // opzionale: se omessa usa photoDate ?? date del post
+        // tags: omessi → eredita dal post
+        // postId: omesso → link al post padre
+      }*/
+    ],
+    content: `
+    <h2>Un regalo di compleanno a Legnano</h2>
+    <p>Ci tenevo a lasciare un breve ricordo sul sito di questo regalo di compleanno che mi ha fatto Elisa. Per i miei ventiquattro anni mi ha regalato due biglietti per andare a vedere dal vivo Turbopaolo, un comico che avevo iniziato a seguire sui social.</p>
+    <p>Il dieci novembre siamo quindi andati insieme al Cinema Teatro Galleria di Legnano. Lo spettacolo è stato davvero divertente e abbiamo passato una piacevolissima serata. Alla fine dello show Turbopaolo ha detto che uscendo dalla sala dopo una decina di minuti si sarebbe fermato per fare foto e video con il pubblico: noi abbiamo aspettato un po', ma vista la tanta gente che si era accalcata e l'attesa che si prospettava piuttosto lunga, abbiamo preferito rientrare tranquillamente verso casa.</p>
+    `
+  },
+
+  { id: "processione-gaggiano-trezzano-2026",
+    title: "Una processione fuori dal comune: da Gaggiano a Trezzano sul Naviglio",
+    date: "2026-11-29",
+    tags: ["musica", "processione"],
+    excerpt: "Domenica 11 ottobre ho suonato con la banda di Gaggiano in una processione decisamente insolita: chilometri lungo la ciclabile del Naviglio, ciclisti in equilibrio sul fossato, una cimice nel momento sbagliato e una tirata d'orecchie finale.",
+    cover: "img/posts/2026/processione-gaggiano-trezzano-2026.jpg",
+    photoDate: '2026-10-11',
+    photos: [
+      /*{
+        src: 'img/posts/2026/processione-gaggiano-trezzano-2026-1.jpg',
+        caption: 'Il panorama lungo il Naviglio durante la processione',
+        date: '2026-10-11',
+      }*/
+    ],
+    relatedPosts: [
+      { id: 'festa-san-vito-gaggiano-2026', label: "Il post precedente sulla banda di Gaggiano" },
+    ],
+    content: `
+    <h2>Un servizio sulla pista ciclabile</h2>
+    <p>Domenica pomeriggio, undici ottobre, sono andato insieme a Elisa e Luciano a suonare con la banda di Gaggiano per una processione religiosa. Tutti e tre ci aspettavamo il classico servizio bandistico di routine, di quelli che durano intorno alle due ore (esclusa la nostra mezz'ora abbondante di viaggio per tratta). Questa volta, però, le cose sono andate in modo parecchio diverso dal solito.</p>
+    <p>La prima sorpresa è arrivata subito dopo la partenza: invece delle classiche vie del centro chiuse al traffico dalle forze dell'ordine, il corteo si è incamminato direttamente lungo la pista ciclabile che costeggia il Naviglio. È stata una situazione nuova e persino divertente, mai capitata prima. La seconda sorpresa, un po' più faticosa, è stata la lunghezza del tragitto: siamo partiti dal Santuario di Sant'Invenzio a Gaggiano e abbiamo camminato fino alla Chiesa Parrocchiale di Sant'Ambrogio a Trezzano sul Naviglio. Non essendo stati avvisati prima della distanza, ci siamo ritrovati ad affrontare una marcia decisamente più lunga del previsto, culminata — una volta arrivati — nell'attesa di un ulteriore momento di preghiera per suonare anche all'uscita dalla chiesa.</p>
+    <img src="img/posts/2026/processione-gaggiano-trezzano-2026-panorama.jpg" alt="Il panorama lungo il Naviglio durante la processione">
+
+    <h2>Ciclisti in equilibrio e l'attacco della cimice</h2>
+    <p>A rendere il pomeriggio ancora più memorabile ci hanno pensato due episodi piuttosto surreali. Il primo riguardava i ciclisti di passaggio: non essendo stata chiusa né segnalata la ciclabile per l'occasione, chi arrivava in bici si ritrovava davanti l'intero corteo ed era costretto a superarci facendo equilibrismo al limite tra l'asfalto e il fossato laterale, comprensibilmente poco entusiasta.</p>
+    <p>Il secondo momento comico è avvenuto nel bel mezzo del cammino, mentre dietro di noi fedeli e sacerdoti erano raccolti in preghiera: una cimice si è posata sulla maglietta di un ragazzino della banda, che preso dal panico ha iniziato a strillare e dimenarsi sotto gli occhi di tutti.</p>
+
+    <h2>Una tirata d'orecchie e il bilancio della giornata</h2>
+    <p>Tra il percorso insolito, la stanchezza per i chilometri macinati e questi imprevisti, nemmeno noi della banda siamo riusciti a mantenere sempre un contegno impeccabile e silenzioso. Nei giorni successivi ci è stato riferito che il parroco si era lamentato per averci sentito borbottare sulla lunghezza del tragitto e per la poca attenzione durante i momenti di preghiera. È stata una segnalazione spiacevole e abbiamo riconosciuto la nostra parte di torto; allo stesso tempo, credo che la verità stia nel mezzo: noi non siamo stati così chiassosi come descritto, e d'altra parte una processione pensata per favorire il raccoglimento richiederebbe anche un'organizzazione logistica un po' più attenta.</p>
+    <p>Al di là di questo piccolo strascico, per me è stato comunque un pomeriggio piacevole: il presidente della banda ci ha anche offerto una bibita al bar dell'oratorio di fronte alla chiesa, i ragazzi della banda si erano organizzati benissimo con le auto per riaccompagnarci alle macchine lasciate a Gaggiano, e camminare lungo il Naviglio con quel panorama — come si vede dalla foto che ho scattato — ha ripagato ampiamente la fatica.</p>
     `
   },
 
