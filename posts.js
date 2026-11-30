@@ -169,7 +169,7 @@ const POSTS = [
   { id: "saggio-natale-scuola-che-sbanda-2026-bacheca",
     title: "Saggio di Natale 2026 della Scuola che sBanda",
     date: "2026-11-29",
-    cover: "",
+    cover: "img/posts/2026/locandina-saggio-natale-scuola-che-sbanda-2026.jpg",
     showInGallery: false,
     pinned: true,
     eventDate: "2026-12-14",
