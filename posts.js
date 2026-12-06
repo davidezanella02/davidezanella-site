@@ -31,10 +31,53 @@
 // ══════════════════════════════════════════════════════
 
 const POSTS = [
+    { id: "calderina-oro-paderno-2026-bacheca",
+      title: "Calderina d'Oro 2026 a Paderno Dugnano",
+      date: "2026-12-06",
+      cover: "",
+      showInGallery: false,
+      pinned: true,
+      eventDate: "2026-12-16",
+      eventTime: "18:00",
+      eventPlace: "Paderno Dugnano",
+      tags: ["musica", "banda palazzolo", "paderno dugnano", "eventi"],
+      relatedPosts: [
+        { id: 'calderina-oro-paderno-2026', label: "📖 Leggi com'è andata:" },
+      ],
+      excerpt: "I giovani della Banda di Palazzolo accompagnano con la musica la cerimonia delle civiche benemerenze di Paderno Dugnano all'Area Metropolis.",
+      content: `
+        <p>Mercoledì pomeriggio si rinnova uno degli appuntamenti istituzionali più sentiti della nostra città: la consegna delle <strong>Calderine d'Oro 2026</strong>, la massima benemerenza civica con cui dal 1979 il Comune di Paderno Dugnano premia cittadini, volontari e realtà che si sono distinti per il loro impegno verso la comunità.</p>
+        <p>Come da tradizione, i giovani della <a href="banda-palazzolo.html">Banda di Palazzolo</a> saranno presenti all'Area Metropolis per accompagnare la serata con alcuni brani e gli immancabili stacchetti musicali durante la consegna delle 7 onorificenze sul palco.</p>
+        <p>📅 16 Dicembre 2026 · 18:00<br>📍 Paderno Dugnano, Area Metropolis (Via Oslavia)<br>🎟️ Ingresso riservato agli invitati</p>
+        <p>ℹ️ Per scoprire tutti i nomi dei premiati e leggere il comunicato ufficiale, visita il <a href="https://www.comune.paderno-dugnano.mi.it/novita/comunicati/dettaglio-notizia/Calderine-dOro-2026/" target="_blank" rel="noopener noreferrer nofollow">sito del Comune di Paderno Dugnano</a>.</p>
+      `
+  },
+
+  { id: "concertino-natale-gaggiano-vigano-2026-bacheca",
+    title: "Concertino di Natale 2026 a Vigano di Gaggiano",
+    date: "2026-12-06",
+    cover: "img/posts/2026/locandina-concertino-natale-gaggiano-vigano-2026.jpg",
+    showInGallery: false,
+    pinned: true,
+    eventDate: "2026-12-20",
+    eventTime: "15:30",
+    eventPlace: "Gaggiano (Vigano)",
+    tags: ["musica", "banda gaggiano", "concerto", "natale"],
+    relatedPosts: [
+      { id: 'concertino-natale-gaggiano-vigano-2026', label: "📖 Leggi com'è andata:" },
+    ],
+    excerpt: "Pomeriggio natalizio nella frazione di Vigano con un concertino del Corpo Musicale di Gaggiano per portare la musica delle feste in tutto il territorio.",
+    content: `
+      <p>Il Natale in musica non si ferma: domenica pomeriggio saremo nella frazione di Vigano con il Corpo Musicale di Gaggiano per un "concertino" in formazione ridotta, pensato per portare l'atmosfera delle feste anche qui.</p>
+      <p>Un'occasione più raccolta ma altrettanto sentita per scambiarci gli auguri prima del 25 dicembre!</p>
+      <p>📅 20 Dicembre 2026 · 15:30<br>📍 Gaggiano, Chiesa di Vigano</p>
+    `
+  },
+
   { id: "concerto-natale-misinto-2026-bacheca",
     title: "Concerto di Natale 2026 a Misinto",
     date: "2026-11-29",
-    cover: "",
+    cover: "img/posts/2026/locandina-concerto-natale-misinto-2026.jpg",
     showInGallery: false,
     pinned: true,
     eventDate: "2026-12-12",
@@ -55,21 +98,25 @@ const POSTS = [
   { id: "concerto-natale-gaggiano-2026-bacheca",
     title: "Concerto di Natale 2026 a Gaggiano",
     date: "2026-11-29",
-    cover: "",
+    cover: "img/posts/2026/locandina-concerto-natale-gaggiano-2026.jpg",
     showInGallery: false,
     pinned: true,
     eventDate: "2026-12-13",
-    eventTime: "17:00",
+    eventTime: "17:30",
     eventPlace: "Gaggiano",
     tags: ["musica", "banda gaggiano", "concerto", "natale"],
     relatedPosts: [
       { id: 'concerto-natale-gaggiano-2026', label: "📖 Leggi com'è andata:" },
+      { id: 'concertino-natale-gaggiano-vigano-2026-bacheca', label: "🎺 Vedi anche il Concertino a Vigano:" },
     ],
     excerpt: "Domenica pomeriggio in musica al Santuario di Sant'Invenzio con il Corpo Musicale di Gaggiano.",
     content: `
       <p>Domenica pomeriggio ci spostiamo lungo il Naviglio: sarò con il Corpo Musicale di Gaggiano per il tradizionale Concerto di Natale, nella suggestiva cornice del Santuario di Sant'Invenzio.</p>
       <p>Un ottimo modo per passare la domenica pomeriggio tra brani natalizi e buona compagnia.</p>
-      <p>📅 13 Dicembre 2026 · 17:00<br>📍 Gaggiano, Santuario di Sant'Invenzio</p>
+      <p>📅 13 Dicembre 2026 · 17:30<br>📍 Gaggiano, Santuario di Sant'Invenzio</p>
+      <p><strong>Non riesci a esserci o vuoi fare il bis?</strong><br>
+      Domenica 20 dicembre alle 15:30 saremo anche presso la <strong>Chiesa di Vigano</strong> per un "concertino" più raccolto, pensato per portare l'atmosfera del Natale anche lì. Vi aspettiamo!</p>
+      <p><img src="img/posts/2026/locandina-concertino-natale-gaggiano-vigano-2026.jpg" alt="Locandina Concertino di Natale 2026 a Vigano"></p>
     `
   },
 
@@ -148,7 +195,7 @@ const POSTS = [
   { id: "concerto-natale-palazzolo-2026-bacheca",
     title: "Concerto di Natale 2026 a Palazzolo Milanese",
     date: "2026-11-29",
-    cover: "",
+    cover: "img/posts/2026/locandina-concerto-natale-palazzolo-2026.jpg",
     showInGallery: false,
     pinned: true,
     eventDate: "2026-12-18",
